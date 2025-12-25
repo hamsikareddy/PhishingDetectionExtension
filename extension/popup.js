@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function() {
         
         try {
             // Send request to backend
-            const response = await fetch('http://localhost:5000/analyze', {
+            const response = await fetch('http://localhost:5001/analyze', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
